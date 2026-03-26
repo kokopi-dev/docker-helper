@@ -1,5 +1,5 @@
 use anyhow::{Context, Result};
-use reqwest::{Client, StatusCode};
+use reqwest::{Client};
 use serde::de::DeserializeOwned;
 use std::time::Duration;
 
@@ -10,7 +10,6 @@ const BACKOFF_BASE_MS: u64 = 300;
 
 /// A thin wrapper around `reqwest::Client` with timeout, retry, and
 /// pagination built in. Construct once and reuse across all API calls.
-///
 /// # Example
 /// ```no_run
 /// let client = HttpClient::new()?;
